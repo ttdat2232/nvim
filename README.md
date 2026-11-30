@@ -1,4 +1,4 @@
-# my-nvim-config
+# my nvim config
 
 Cấu hình Neovim cá nhân dùng [lazy.nvim](https://github.com/folke/lazy.nvim) để quản lý plugin.
 
